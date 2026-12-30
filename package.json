@@ -1,0 +1,12 @@
+{
+  "name": "transitroll-attendance",
+  "version": "1.0.0",
+  "description": "Student Attendance & Campus Bus Tracker (Zero-dependency Node.js + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
